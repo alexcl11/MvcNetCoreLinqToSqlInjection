@@ -1,0 +1,28 @@
+﻿@model List<Doctor>
+
+    <h1>Doctores</h1>
+    <br />
+    <hr />
+    <br />
+
+    <table class="table table-bordered">
+        <thead>
+            <th>ID</th>
+            <th>APELLIDO</th>
+            <th>ESPECIALIDAD</th>
+            <th>SALARIO</th>
+            <th>ID HOSPITAL</th>
+        </thead>
+        <tbody>
+            @foreach(Doctor doctor in Model)
+            {
+                <tr>
+                    <td>@doctor.IdDoctor</td>
+                    <td>@doctor.Apellido</td>
+                    <td>@doctor.Especialidad</td>
+                    <td>@doctor.Salario €</td>
+                    <td>@doctor.IdHospital</td>
+                </tr>
+            }
+        </tbody>
+    </tabl>
